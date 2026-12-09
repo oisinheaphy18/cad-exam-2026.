@@ -1,0 +1,58 @@
+import { DBEventItem } from "../shared/types";
+
+export const events: DBEventItem[] = [
+  {
+    id: "E1",
+    title: "The Harbour Lights — Summer Tour",
+    capacity: 13000,
+    ticketPrice: 65,
+    venueType: "Arena",
+    eventType: "Concert",
+    ticketsSold: 0,
+  },
+  {
+    id: "E2",
+    title: "Niamh Kelly — Stand-Up Live",
+    capacity: 1200,
+    ticketPrice: 30,
+    venueType: "Theatre",
+    eventType: "Comedy",
+    ticketsSold: 0,
+  },
+  {
+    id: "E3",
+    title: "Leinster Cup Final",
+    capacity: 50000,
+    ticketPrice: 45,
+    venueType: "OpenAir",
+    eventType: "Sport",
+    ticketsSold: 0,
+  },
+  {
+    id: "E4",
+    title: "Midsummer Folk Festival",
+    capacity: 20000,
+    ticketPrice: 80,
+    venueType: "OpenAir",
+    eventType: "Concert",
+    ticketsSold: 0,
+  },
+  {
+    id: "E5",
+    title: "National Basketball Finals",
+    capacity: 9000,
+    ticketPrice: 25,
+    venueType: "Arena",
+    eventType: "Sport",
+    ticketsSold: 0,
+  },
+  {
+    id: "E6",
+    title: "Comedy Gala Night",
+    capacity: 3000,
+    ticketPrice: 40,
+    venueType: "Arena",
+    eventType: "Comedy",
+    ticketsSold: 0,
+  },
+];
